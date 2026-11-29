@@ -115,3 +115,7 @@ Information about the challenge and the themes are available on [30daymapchallen
 
 <img src="/map/feeling.png" width="75%"/>
 
+[Day29](https://github.com/DevJupyHUB/my-30DayMapChallenge-plots/blob/main/code/pt_dem.ipynb)
+
+<img src="/map/pt_dem.png" width="75%"/>
+
