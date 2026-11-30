@@ -119,3 +119,7 @@ Information about the challenge and the themes are available on [30daymapchallen
 
 <img src="/map/pt_dem.png" width="75%"/>
 
+[Day30](https://github.com/DevJupyHUB/my-30DayMapChallenge-plots/blob/main/map/azores.png)
+
+<img src="/map/azores.png" width="75%"/>
+
